@@ -1,0 +1,11 @@
+[project]
+name = "gokart-reader"
+version = "0.1.0"
+description = ""
+requires-python = ">=3.12"
+dependencies = [
+    "black>=26.1.0",
+    "pillow>=12.1.0",
+    "pyserial>=3.5",
+    "requests>=2.32.5",
+]
