@@ -132,7 +132,12 @@ if __name__ == "__main__":
     # Create Tkinter window with title and maximize it
     root = Tk()
     root.title("Gokartrace Lap Tracker")
-    root.state("zoomed")
+    try:
+        # Works on Windows and macOS
+        root.state("zoomed")
+    except TclError:
+        # Works on most Linux distributions
+        root.attributes("-zoomed", True)
     root.lift()
     root.focus_force()
 
